@@ -7,7 +7,7 @@ app.use(express.text())
 app.use(express.static("public"))
 
 app.get("/api/campania", (req, res) => {
-  res.send("Campaña: comunicación clara, convivencia digital y participación ciudadana.")
+  res.send("Campaña: Jordnas de limpieza para la proxima semana.")
 })
 
 app.get("/api/avisos", (req, res) => {

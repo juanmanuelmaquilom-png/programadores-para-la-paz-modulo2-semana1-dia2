@@ -1,8 +1,8 @@
 Reflexión sobre comunicación digital y fetch – Módulo 2 Semana 1 Día 2
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Juan Manuel Maquilon Minota
+Fecha:7/05/2026
+Nombre de la rama:juan_maquilon
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +18,4 @@ En tu respuesta menciona al menos dos de estas ideas:
 - prevención de desinformación
 - cultura de paz
 
-Respuesta:
+Respuesta: Una plataforma comunitaria sólida requiere un flujo constante de datos para garantizar el acceso a la información de todos los miembros. Mediante el uso de fetch para consultar el servidor, aseguramos que los ciudadanos vean datos reales y actualizados, lo que fortalece la confianza comunitaria. Por otro lado, la capacidad de enviar propuestas directamente desde la web fomenta la participación ciudadana activa. Este diálogo técnico entre cliente y servidor no solo agiliza la gestión, sino que construye una herramienta transparente para la recepción de propuestas y el desarrollo colectivo.

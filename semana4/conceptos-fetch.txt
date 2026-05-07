@@ -1,47 +1,47 @@
 Conceptos básicos de fetch – Módulo 2 Semana 1 Día 2
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Juan Manuel Maquilon Minota
+Fecha:7/05/2026
+Nombre de la rama:juan_maquilon
 
 Responde con tus propias palabras.
 
 1. ¿Qué es fetch?
 
-Respuesta:
+Respuesta: Es una función de JavaScript que permite realizar peticiones HTTP a un servidor de forma asíncrona.
 
 2. ¿Para qué sirve fetch en una página web?
 
-Respuesta:
+Respuesta: Para obtener o enviar datos sin necesidad de recargar toda la página web.
 
 3. ¿Qué significa que el cliente consulte información al servidor?
 
-Respuesta:
+Respuesta: Significa que el navegador (cliente) solicita datos específicos al servidor para mostrarlos al usuario.
 
 4. ¿Qué ruta se usa para consultar la campaña?
 
-Respuesta:
+Respuesta: http://localhost:3000/campania
 
 5. ¿Qué ruta se usa para consultar avisos?
 
-Respuesta:
+Respuesta: http://localhost:3000/avisos
 
 6. ¿Qué ruta se usa para enviar propuestas?
 
-Respuesta:
+Respuesta: http://localhost:3000/propuestas
 
 7. ¿Qué método se usa para consultar información?
 
-Respuesta:
+Respuesta: GET
 
 8. ¿Qué método se usa para enviar información?
 
-Respuesta:
+Respuesta: POST
 
 9. ¿Qué hace await en esta práctica?
 
-Respuesta:
+Respuesta: Pausa la ejecución de la función hasta que la promesa (la respuesta del servidor) se resuelva, evitando errores de datos vacíos.
 
 10. ¿Cómo ayuda fetch a construir una plataforma comunitaria?
 
-Respuesta:
+Respuesta: Permite que la información sea dinámica; los vecinos pueden ver actualizaciones en tiempo real y enviar sus propias ideas de inmediato.

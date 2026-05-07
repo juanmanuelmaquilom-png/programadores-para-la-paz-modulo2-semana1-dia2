@@ -9,14 +9,14 @@ const propuesta = document.getElementById("propuesta")
 btnCampania.addEventListener("click", async () => {
   const respuesta = await fetch("/api/campania")
   const texto = await respuesta.text()
-
+//primer uso de fetch
   respuestaConsulta.textContent = texto
 })
 
 btnAvisos.addEventListener("click", async () => {
   const respuesta = await fetch("/api/avisos")
   const texto = await respuesta.text()
-
+//segundo uso de fetch
   respuestaConsulta.textContent = texto
 })
 
@@ -27,7 +27,7 @@ btnEnviar.addEventListener("click", async () => {
     method: "POST",
     headers: {
       "Content-Type": "text/plain; charset=utf-8"
-    },
+    },//tercer uso de fetch
     body: textoPropuesta
   })
 
